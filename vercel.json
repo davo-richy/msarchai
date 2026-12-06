@@ -3,6 +3,11 @@
   "outputDirectory": "artifacts/ms-arch/dist",
   "installCommand": "npm install -g pnpm && pnpm install --frozen-lockfile=false",
   "framework": null,
+  "functions": {
+    "api/run-agent.ts": {
+      "maxDuration": 60
+    }
+  },
   "rewrites": [
     { "source": "/((?!api/).*)", "destination": "/index.html" }
   ]

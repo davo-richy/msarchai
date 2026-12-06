@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MS Arch — AI system architecture generator</title>
+    <meta
+      name="description"
+      content="Describe an app idea in plain English and get a production-grade architecture diagram, PostgreSQL schema, API contract, threat model, deployment plan, README and master AI prompt."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1117'/><path d='M24 70V32h10l16 22 16-22h10v38H66V50L50 70 34 50v20z' fill='%2338bdf8'/></svg>"
+    />
+    <script>
+      // Apply the saved theme before paint so there is no flash.
+      try {
+        var saved = localStorage.getItem("ms-arch:theme");
+        var dark =
+          saved === "dark" ||
+          (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
